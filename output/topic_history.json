@@ -1,75 +1,5 @@
 [
 {
-"date": "2026-09-29",
-"label": "EU AI Act",
-"mentions": 7
-},
-{
-"date": "2026-09-29",
-"label": "Fox Business",
-"mentions": 4
-},
-{
-"date": "2026-09-29",
-"label": "Information Collection",
-"mentions": 3
-},
-{
-"date": "2026-09-29",
-"label": "Digital Sovereignty",
-"mentions": 3
-},
-{
-"date": "2026-09-29",
-"label": "Chip Industry",
-"mentions": 3
-},
-{
-"date": "2026-09-29",
-"label": "Pope Leo XIV",
-"mentions": 2
-},
-{
-"date": "2026-09-29",
-"label": "AI Regulation Stance",
-"mentions": 2
-},
-{
-"date": "2026-09-29",
-"label": "Anthropic CEO Dario",
-"mentions": 2
-},
-{
-"date": "2026-09-29",
-"label": "CEO Dario Amodei",
-"mentions": 2
-},
-{
-"date": "2026-09-29",
-"label": "Under Proclamation",
-"mentions": 2
-},
-{
-"date": "2026-09-29",
-"label": "Santa Fe",
-"mentions": 2
-},
-{
-"date": "2026-09-29",
-"label": "Jensen Huang",
-"mentions": 2
-},
-{
-"date": "2026-09-29",
-"label": "JD Supra",
-"mentions": 2
-},
-{
-"date": "2026-09-29",
-"label": "CBS News",
-"mentions": 2
-},
-{
 "date": "2026-09-30",
 "label": "AI Regulation",
 "mentions": 11
@@ -4791,6 +4721,66 @@
 },
 {
 "date": "2026-11-28",
+"label": "Il Sole",
+"mentions": 2
+},
+{
+"date": "2026-11-29",
+"label": "Digital Sovereignty",
+"mentions": 15
+},
+{
+"date": "2026-11-29",
+"label": "AI Regulation",
+"mentions": 7
+},
+{
+"date": "2026-11-29",
+"label": "Proposed Rule Change",
+"mentions": 2
+},
+{
+"date": "2026-11-29",
+"label": "Agency Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-11-29",
+"label": "Information Collection Activities",
+"mentions": 2
+},
+{
+"date": "2026-11-29",
+"label": "EU AI Act",
+"mentions": 2
+},
+{
+"date": "2026-11-29",
+"label": "European Parliament",
+"mentions": 2
+},
+{
+"date": "2026-11-29",
+"label": "Self-Regulatory Organizations",
+"mentions": 2
+},
+{
+"date": "2026-11-29",
+"label": "LLC Notice",
+"mentions": 2
+},
+{
+"date": "2026-11-29",
+"label": "Protection Act",
+"mentions": 2
+},
+{
+"date": "2026-11-29",
+"label": "FF News",
+"mentions": 2
+},
+{
+"date": "2026-11-29",
 "label": "Il Sole",
 "mentions": 2
 }
