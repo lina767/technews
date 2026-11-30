@@ -1,50 +1,5 @@
 [
 {
-"date": "2026-09-30",
-"label": "AI Regulation",
-"mentions": 11
-},
-{
-"date": "2026-09-30",
-"label": "EU AI Act",
-"mentions": 5
-},
-{
-"date": "2026-09-30",
-"label": "Digital Sovereignty",
-"mentions": 3
-},
-{
-"date": "2026-09-30",
-"label": "Pope Leo",
-"mentions": 3
-},
-{
-"date": "2026-09-30",
-"label": "Fox Business",
-"mentions": 3
-},
-{
-"date": "2026-09-30",
-"label": "Information Collection",
-"mentions": 2
-},
-{
-"date": "2026-09-30",
-"label": "Sanctions Regulations",
-"mentions": 2
-},
-{
-"date": "2026-09-30",
-"label": "Santa Fe",
-"mentions": 2
-},
-{
-"date": "2026-09-30",
-"label": "Anthropic CEO",
-"mentions": 2
-},
-{
 "date": "2026-10-01",
 "label": "AI Regulation",
 "mentions": 8
@@ -4782,6 +4737,56 @@
 {
 "date": "2026-11-29",
 "label": "Il Sole",
+"mentions": 2
+},
+{
+"date": "2026-11-30",
+"label": "Digital Sovereignty",
+"mentions": 8
+},
+{
+"date": "2026-11-30",
+"label": "EU AI Act",
+"mentions": 7
+},
+{
+"date": "2026-11-30",
+"label": "AI Regulation",
+"mentions": 7
+},
+{
+"date": "2026-11-30",
+"label": "Agency Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-11-30",
+"label": "Information Collection Activities",
+"mentions": 2
+},
+{
+"date": "2026-11-30",
+"label": "Tech Review Africa",
+"mentions": 2
+},
+{
+"date": "2026-11-30",
+"label": "European Parliament",
+"mentions": 2
+},
+{
+"date": "2026-11-30",
+"label": "Child Safety",
+"mentions": 2
+},
+{
+"date": "2026-11-30",
+"label": "Jensen Huang",
+"mentions": 2
+},
+{
+"date": "2026-11-30",
+"label": "IT Brief",
 "mentions": 2
 }
 ]
