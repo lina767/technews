@@ -1,170 +1,5 @@
 [
 {
-"date": "2026-10-01",
-"label": "AI Regulation",
-"mentions": 8
-},
-{
-"date": "2026-10-01",
-"label": "Fox Business",
-"mentions": 4
-},
-{
-"date": "2026-10-01",
-"label": "EU AI Act",
-"mentions": 3
-},
-{
-"date": "2026-10-01",
-"label": "Information Collection",
-"mentions": 3
-},
-{
-"date": "2026-10-01",
-"label": "Guidance Public Engagement",
-"mentions": 2
-},
-{
-"date": "2026-10-01",
-"label": "Public Engagement Survey",
-"mentions": 2
-},
-{
-"date": "2026-10-01",
-"label": "International Traffic",
-"mentions": 2
-},
-{
-"date": "2026-10-01",
-"label": "Arms Regulations",
-"mentions": 2
-},
-{
-"date": "2026-10-01",
-"label": "Sanctions Regulations",
-"mentions": 2
-},
-{
-"date": "2026-10-01",
-"label": "Super Intelligence",
-"mentions": 2
-},
-{
-"date": "2026-10-01",
-"label": "Santa Fe",
-"mentions": 2
-},
-{
-"date": "2026-10-01",
-"label": "Edge AI",
-"mentions": 2
-},
-{
-"date": "2026-10-01",
-"label": "AI Data",
-"mentions": 2
-},
-{
-"date": "2026-10-01",
-"label": "Supply Chain",
-"mentions": 2
-},
-{
-"date": "2026-10-01",
-"label": "Big Tech",
-"mentions": 2
-},
-{
-"date": "2026-10-01",
-"label": "White House",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "AI Regulation",
-"mentions": 9
-},
-{
-"date": "2026-10-02",
-"label": "Information Collection",
-"mentions": 3
-},
-{
-"date": "2026-10-02",
-"label": "Fox Business",
-"mentions": 3
-},
-{
-"date": "2026-10-02",
-"label": "Foreign-Trade Zone FTZ",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "Guidance Public Engagement",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "Public Engagement Survey",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "EU AI Act",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "Production Activity",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "Inc Semiconductor",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "International Traffic",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "Arms Regulations",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "Sanctions Regulations",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "Santa Fe",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "Edge AI",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "Dario Amodei",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "Washington Examiner",
-"mentions": 2
-},
-{
-"date": "2026-10-02",
-"label": "White House",
-"mentions": 2
-},
-{
 "date": "2026-10-03",
 "label": "AI Regulation",
 "mentions": 11
@@ -4787,6 +4622,61 @@
 {
 "date": "2026-11-30",
 "label": "IT Brief",
+"mentions": 2
+},
+{
+"date": "2026-12-02",
+"label": "EU AI Act",
+"mentions": 13
+},
+{
+"date": "2026-12-02",
+"label": "Digital Sovereignty",
+"mentions": 8
+},
+{
+"date": "2026-12-02",
+"label": "Jensen Huang",
+"mentions": 6
+},
+{
+"date": "2026-12-02",
+"label": "Agency Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-12-02",
+"label": "Information Collection Activities",
+"mentions": 2
+},
+{
+"date": "2026-12-02",
+"label": "Urges AI Regulation",
+"mentions": 2
+},
+{
+"date": "2026-12-02",
+"label": "European Parliament",
+"mentions": 2
+},
+{
+"date": "2026-12-02",
+"label": "Child Safety",
+"mentions": 2
+},
+{
+"date": "2026-12-02",
+"label": "AI Compute",
+"mentions": 2
+},
+{
+"date": "2026-12-02",
+"label": "Physical AI",
+"mentions": 2
+},
+{
+"date": "2026-12-02",
+"label": "Business News",
 "mentions": 2
 }
 ]
