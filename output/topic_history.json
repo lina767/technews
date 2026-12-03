@@ -1,85 +1,5 @@
 [
 {
-"date": "2026-10-03",
-"label": "AI Regulation",
-"mentions": 11
-},
-{
-"date": "2026-10-03",
-"label": "Fox Business",
-"mentions": 3
-},
-{
-"date": "2026-10-03",
-"label": "Foreign-Trade Zone FTZ",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "Agency Information Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "Information Collection Activities",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "Guidance Public Engagement",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "Public Engagement Survey",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "Production Activity",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "Inc Semiconductor",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "International Traffic",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "Arms Regulations",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "Edge AI",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "Wes Moore",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "San Francisco",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "White House",
-"mentions": 2
-},
-{
-"date": "2026-10-03",
-"label": "Dario Amodei",
-"mentions": 2
-},
-{
 "date": "2026-10-04",
 "label": "AI Regulation",
 "mentions": 11
@@ -4677,6 +4597,66 @@
 {
 "date": "2026-12-02",
 "label": "Business News",
+"mentions": 2
+},
+{
+"date": "2026-12-03",
+"label": "EU AI Act",
+"mentions": 16
+},
+{
+"date": "2026-12-03",
+"label": "Digital Sovereignty",
+"mentions": 12
+},
+{
+"date": "2026-12-03",
+"label": "Jensen Huang",
+"mentions": 4
+},
+{
+"date": "2026-12-03",
+"label": "Agency Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-12-03",
+"label": "Information Collection Activities",
+"mentions": 2
+},
+{
+"date": "2026-12-03",
+"label": "Digital Watch Observatory",
+"mentions": 2
+},
+{
+"date": "2026-12-03",
+"label": "Global AI Regulation",
+"mentions": 2
+},
+{
+"date": "2026-12-03",
+"label": "Tech Review Africa",
+"mentions": 2
+},
+{
+"date": "2026-12-03",
+"label": "Business News Nigeria",
+"mentions": 2
+},
+{
+"date": "2026-12-03",
+"label": "Data Center",
+"mentions": 2
+},
+{
+"date": "2026-12-03",
+"label": "Sovereign AI",
+"mentions": 2
+},
+{
+"date": "2026-12-03",
+"label": "Anthropic CEO",
 "mentions": 2
 }
 ]
