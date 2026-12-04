@@ -1,85 +1,5 @@
 [
 {
-"date": "2026-10-04",
-"label": "AI Regulation",
-"mentions": 11
-},
-{
-"date": "2026-10-04",
-"label": "Fox Business",
-"mentions": 3
-},
-{
-"date": "2026-10-04",
-"label": "Foreign-Trade Zone FTZ",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "Agency Information Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "Information Collection Activities",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "Guidance Public Engagement",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "Public Engagement Survey",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "Production Activity",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "Inc Semiconductor",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "International Traffic",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "Arms Regulations",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "Edge AI",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "Wes Moore",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "San Francisco",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "White House",
-"mentions": 2
-},
-{
-"date": "2026-10-04",
-"label": "Dario Amodei",
-"mentions": 2
-},
-{
 "date": "2026-10-05",
 "label": "AI Regulation",
 "mentions": 12
@@ -4657,6 +4577,66 @@
 {
 "date": "2026-12-03",
 "label": "Anthropic CEO",
+"mentions": 2
+},
+{
+"date": "2026-12-04",
+"label": "AI Regulation",
+"mentions": 11
+},
+{
+"date": "2026-12-04",
+"label": "EU AI Act",
+"mentions": 10
+},
+{
+"date": "2026-12-04",
+"label": "Digital Sovereignty",
+"mentions": 9
+},
+{
+"date": "2026-12-04",
+"label": "Jensen Huang",
+"mentions": 5
+},
+{
+"date": "2026-12-04",
+"label": "Physical AI",
+"mentions": 3
+},
+{
+"date": "2026-12-04",
+"label": "Anthropic CEO",
+"mentions": 3
+},
+{
+"date": "2026-12-04",
+"label": "Agency Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-12-04",
+"label": "Information Collection Activities",
+"mentions": 2
+},
+{
+"date": "2026-12-04",
+"label": "Collection Activities Submission",
+"mentions": 2
+},
+{
+"date": "2026-12-04",
+"label": "Digital Watch Observatory",
+"mentions": 2
+},
+{
+"date": "2026-12-04",
+"label": "Comment Request",
+"mentions": 2
+},
+{
+"date": "2026-12-04",
+"label": "Sovereign AI",
 "mentions": 2
 }
 ]
