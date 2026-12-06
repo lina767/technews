@@ -1,100 +1,5 @@
 [
 {
-"date": "2026-10-06",
-"label": "AI Regulation",
-"mentions": 13
-},
-{
-"date": "2026-10-06",
-"label": "EU AI Act",
-"mentions": 7
-},
-{
-"date": "2026-10-06",
-"label": "Agentic AI",
-"mentions": 3
-},
-{
-"date": "2026-10-06",
-"label": "Digital Sovereignty",
-"mentions": 3
-},
-{
-"date": "2026-10-06",
-"label": "Foreign-Trade Zone FTZ",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "Agency Information Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "Information Collection Activities",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "Guidance Public Engagement",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "Public Engagement Survey",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "Production Activity",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "Inc Semiconductor",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "North Carolina",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "International Traffic",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "Arms Regulations",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "Senate Hearing",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "Big Tech",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "Met Police",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "Wes Moore",
-"mentions": 2
-},
-{
-"date": "2026-10-06",
-"label": "Sam Altman",
-"mentions": 2
-},
-{
 "date": "2026-10-07",
 "label": "AI Regulation",
 "mentions": 7
@@ -4636,6 +4541,101 @@
 },
 {
 "date": "2026-12-05",
+"label": "Anthropic CEO",
+"mentions": 2
+},
+{
+"date": "2026-12-06",
+"label": "AI Regulation",
+"mentions": 10
+},
+{
+"date": "2026-12-06",
+"label": "EU AI Act",
+"mentions": 9
+},
+{
+"date": "2026-12-06",
+"label": "Jensen Huang",
+"mentions": 5
+},
+{
+"date": "2026-12-06",
+"label": "Digital Sovereignty",
+"mentions": 4
+},
+{
+"date": "2026-12-06",
+"label": "Agency Information Collection",
+"mentions": 3
+},
+{
+"date": "2026-12-06",
+"label": "Information Collection Activities",
+"mentions": 3
+},
+{
+"date": "2026-12-06",
+"label": "Physical AI",
+"mentions": 3
+},
+{
+"date": "2026-12-06",
+"label": "Digital Services Act",
+"mentions": 2
+},
+{
+"date": "2026-12-06",
+"label": "Exchange Inc Notice",
+"mentions": 2
+},
+{
+"date": "2026-12-06",
+"label": "Proposed Rule Change",
+"mentions": 2
+},
+{
+"date": "2026-12-06",
+"label": "Collection Activities Submission",
+"mentions": 2
+},
+{
+"date": "2026-12-06",
+"label": "Order Renewing Temporary",
+"mentions": 2
+},
+{
+"date": "2026-12-06",
+"label": "Renewing Temporary Denial",
+"mentions": 2
+},
+{
+"date": "2026-12-06",
+"label": "Self-Regulatory Organizations",
+"mentions": 2
+},
+{
+"date": "2026-12-06",
+"label": "United States",
+"mentions": 2
+},
+{
+"date": "2026-12-06",
+"label": "Comment Request",
+"mentions": 2
+},
+{
+"date": "2026-12-06",
+"label": "Export Privileges",
+"mentions": 2
+},
+{
+"date": "2026-12-06",
+"label": "Human Rights",
+"mentions": 2
+},
+{
+"date": "2026-12-06",
 "label": "Anthropic CEO",
 "mentions": 2
 }
