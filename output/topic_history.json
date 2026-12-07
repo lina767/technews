@@ -1,90 +1,5 @@
 [
 {
-"date": "2026-10-07",
-"label": "AI Regulation",
-"mentions": 7
-},
-{
-"date": "2026-10-07",
-"label": "EU AI Act",
-"mentions": 5
-},
-{
-"date": "2026-10-07",
-"label": "Digital Sovereignty",
-"mentions": 4
-},
-{
-"date": "2026-10-07",
-"label": "Foreign-Trade Zone FTZ",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "Guidance Public Engagement",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "Public Engagement Survey",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "European AI",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "Production Activity",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "Inc Semiconductor",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "North Carolina",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "Information Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "International Traffic",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "Arms Regulations",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "Senate Hearing",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "Big Tech",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "Sam Altman",
-"mentions": 2
-},
-{
-"date": "2026-10-07",
-"label": "Wes Moore",
-"mentions": 2
-},
-{
 "date": "2026-10-08",
 "label": "EU AI Act",
 "mentions": 6
@@ -4637,6 +4552,96 @@
 {
 "date": "2026-12-06",
 "label": "Anthropic CEO",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "EU AI Act",
+"mentions": 9
+},
+{
+"date": "2026-12-07",
+"label": "AI Regulation",
+"mentions": 9
+},
+{
+"date": "2026-12-07",
+"label": "Digital Sovereignty",
+"mentions": 5
+},
+{
+"date": "2026-12-07",
+"label": "Jensen Huang",
+"mentions": 4
+},
+{
+"date": "2026-12-07",
+"label": "Digital Services Act",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "Exchange Inc Notice",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "Proposed Rule Change",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "Order Renewing Temporary",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "Renewing Temporary Denial",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "Agency Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "Information Collection Activities",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "Self-Regulatory Organizations",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "United States",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "Export Privileges",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "Human Rights",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "Data Center",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "AI Chips",
+"mentions": 2
+},
+{
+"date": "2026-12-07",
+"label": "Physical AI",
 "mentions": 2
 }
 ]
