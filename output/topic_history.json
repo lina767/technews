@@ -1,90 +1,5 @@
 [
 {
-"date": "2026-10-08",
-"label": "EU AI Act",
-"mentions": 6
-},
-{
-"date": "2026-10-08",
-"label": "AI Regulation",
-"mentions": 6
-},
-{
-"date": "2026-10-08",
-"label": "European AI",
-"mentions": 3
-},
-{
-"date": "2026-10-08",
-"label": "Advanced Packaging",
-"mentions": 3
-},
-{
-"date": "2026-10-08",
-"label": "Digital Sovereignty",
-"mentions": 3
-},
-{
-"date": "2026-10-08",
-"label": "Foreign-Trade Zone FTZ",
-"mentions": 2
-},
-{
-"date": "2026-10-08",
-"label": "Production Activity",
-"mentions": 2
-},
-{
-"date": "2026-10-08",
-"label": "Inc Semiconductor",
-"mentions": 2
-},
-{
-"date": "2026-10-08",
-"label": "North Carolina",
-"mentions": 2
-},
-{
-"date": "2026-10-08",
-"label": "Chrysanthemum White",
-"mentions": 2
-},
-{
-"date": "2026-10-08",
-"label": "Senate Hearing",
-"mentions": 2
-},
-{
-"date": "2026-10-08",
-"label": "Can AI",
-"mentions": 2
-},
-{
-"date": "2026-10-08",
-"label": "Process Control",
-"mentions": 2
-},
-{
-"date": "2026-10-08",
-"label": "Laptop Ultra",
-"mentions": 2
-},
-{
-"date": "2026-10-08",
-"label": "York City",
-"mentions": 2
-},
-{
-"date": "2026-10-08",
-"label": "Sam Altman",
-"mentions": 2
-},
-{
-"date": "2026-10-08",
-"label": "Wes Moore",
-"mentions": 2
-},
-{
 "date": "2026-10-09",
 "label": "AI Regulation",
 "mentions": 10
@@ -4642,6 +4557,96 @@
 {
 "date": "2026-12-07",
 "label": "Physical AI",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "AI Regulation",
+"mentions": 12
+},
+{
+"date": "2026-12-08",
+"label": "Digital Sovereignty",
+"mentions": 6
+},
+{
+"date": "2026-12-08",
+"label": "EU AI Act",
+"mentions": 5
+},
+{
+"date": "2026-12-08",
+"label": "Jensen Huang",
+"mentions": 3
+},
+{
+"date": "2026-12-08",
+"label": "Exchange Inc Notice",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "Proposed Rule Change",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "Order Renewing Temporary",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "Renewing Temporary Denial",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "Agency Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "Information Collection Activities",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "Advanced Models Raise",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "Human Rights",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "Self-Regulatory Organizations",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "United States",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "Export Privileges",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "Tech Policy",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "Data Centers",
+"mentions": 2
+},
+{
+"date": "2026-12-08",
+"label": "Superpower Daily",
 "mentions": 2
 }
 ]
