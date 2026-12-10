@@ -1,100 +1,5 @@
 [
 {
-"date": "2026-10-10",
-"label": "EU AI Act",
-"mentions": 7
-},
-{
-"date": "2026-10-10",
-"label": "AI Regulation",
-"mentions": 6
-},
-{
-"date": "2026-10-10",
-"label": "Agency Information Collection",
-"mentions": 3
-},
-{
-"date": "2026-10-10",
-"label": "Information Collection Activities",
-"mentions": 3
-},
-{
-"date": "2026-10-10",
-"label": "Advanced Packaging",
-"mentions": 3
-},
-{
-"date": "2026-10-10",
-"label": "Modern Ghana",
-"mentions": 3
-},
-{
-"date": "2026-10-10",
-"label": "Digital Watch Observatory",
-"mentions": 2
-},
-{
-"date": "2026-10-10",
-"label": "Sen Adam Schiff",
-"mentions": 2
-},
-{
-"date": "2026-10-10",
-"label": "Union Minister Ashwini",
-"mentions": 2
-},
-{
-"date": "2026-10-10",
-"label": "Minister Ashwini Vaishnaw",
-"mentions": 2
-},
-{
-"date": "2026-10-10",
-"label": "European AI",
-"mentions": 2
-},
-{
-"date": "2026-10-10",
-"label": "Chrysanthemum White",
-"mentions": 2
-},
-{
-"date": "2026-10-10",
-"label": "Process Control",
-"mentions": 2
-},
-{
-"date": "2026-10-10",
-"label": "Data Centers",
-"mentions": 2
-},
-{
-"date": "2026-10-10",
-"label": "Physical AI",
-"mentions": 2
-},
-{
-"date": "2026-10-10",
-"label": "A.I Regulation",
-"mentions": 2
-},
-{
-"date": "2026-10-10",
-"label": "Digital Sovereignty",
-"mentions": 2
-},
-{
-"date": "2026-10-10",
-"label": "Sam Altman",
-"mentions": 2
-},
-{
-"date": "2026-10-10",
-"label": "York City",
-"mentions": 2
-},
-{
 "date": "2026-10-11",
 "label": "EU AI Act",
 "mentions": 7
@@ -4642,6 +4547,96 @@
 {
 "date": "2026-12-09",
 "label": "Al Jazeera",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "AI Regulation",
+"mentions": 7
+},
+{
+"date": "2026-12-10",
+"label": "Digital Sovereignty",
+"mentions": 5
+},
+{
+"date": "2026-12-10",
+"label": "EU AI Act",
+"mentions": 4
+},
+{
+"date": "2026-12-10",
+"label": "Exchange Inc Notice",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Proposed Rule Change",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Order Renewing Temporary",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Renewing Temporary Denial",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Tech Policy Press",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Human Rights",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Self-Regulatory Organizations",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "United States",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Export Privileges",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Jensen Huang",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Data Centers",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Gov Spanberger",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Al Jazeera",
+"mentions": 2
+},
+{
+"date": "2026-12-10",
+"label": "Business News",
 "mentions": 2
 }
 ]
