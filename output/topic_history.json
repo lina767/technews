@@ -1,80 +1,5 @@
 [
 {
-"date": "2026-10-11",
-"label": "EU AI Act",
-"mentions": 7
-},
-{
-"date": "2026-10-11",
-"label": "AI Regulation",
-"mentions": 6
-},
-{
-"date": "2026-10-11",
-"label": "Agency Information Collection",
-"mentions": 3
-},
-{
-"date": "2026-10-11",
-"label": "Information Collection Activities",
-"mentions": 3
-},
-{
-"date": "2026-10-11",
-"label": "Advanced Packaging",
-"mentions": 3
-},
-{
-"date": "2026-10-11",
-"label": "Digital Sovereignty",
-"mentions": 3
-},
-{
-"date": "2026-10-11",
-"label": "Sen Adam Schiff",
-"mentions": 2
-},
-{
-"date": "2026-10-11",
-"label": "Digital Watch Observatory",
-"mentions": 2
-},
-{
-"date": "2026-10-11",
-"label": "European AI",
-"mentions": 2
-},
-{
-"date": "2026-10-11",
-"label": "Chrysanthemum White",
-"mentions": 2
-},
-{
-"date": "2026-10-11",
-"label": "Process Control",
-"mentions": 2
-},
-{
-"date": "2026-10-11",
-"label": "Data Centers",
-"mentions": 2
-},
-{
-"date": "2026-10-11",
-"label": "Physical AI",
-"mentions": 2
-},
-{
-"date": "2026-10-11",
-"label": "A.I Regulation",
-"mentions": 2
-},
-{
-"date": "2026-10-11",
-"label": "Sam Altman",
-"mentions": 2
-},
-{
 "date": "2026-10-12",
 "label": "EU AI Act",
 "mentions": 5
@@ -4637,6 +4562,76 @@
 {
 "date": "2026-12-10",
 "label": "Business News",
+"mentions": 2
+},
+{
+"date": "2026-12-11",
+"label": "AI Regulation",
+"mentions": 9
+},
+{
+"date": "2026-12-11",
+"label": "EU AI Act",
+"mentions": 5
+},
+{
+"date": "2026-12-11",
+"label": "Digital Sovereignty",
+"mentions": 3
+},
+{
+"date": "2026-12-11",
+"label": "Exchange Inc Notice",
+"mentions": 2
+},
+{
+"date": "2026-12-11",
+"label": "Proposed Rule Change",
+"mentions": 2
+},
+{
+"date": "2026-12-11",
+"label": "Tech Policy Press",
+"mentions": 2
+},
+{
+"date": "2026-12-11",
+"label": "United States",
+"mentions": 2
+},
+{
+"date": "2026-12-11",
+"label": "Self-Regulatory Organizations",
+"mentions": 2
+},
+{
+"date": "2026-12-11",
+"label": "Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-12-11",
+"label": "Jensen Huang",
+"mentions": 2
+},
+{
+"date": "2026-12-11",
+"label": "Should Show",
+"mentions": 2
+},
+{
+"date": "2026-12-11",
+"label": "Human Oversight",
+"mentions": 2
+},
+{
+"date": "2026-12-11",
+"label": "Al Jazeera",
+"mentions": 2
+},
+{
+"date": "2026-12-11",
+"label": "AI Weekly",
 "mentions": 2
 }
 ]
