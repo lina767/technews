@@ -1,60 +1,5 @@
 [
 {
-"date": "2026-10-13",
-"label": "AI Regulation",
-"mentions": 6
-},
-{
-"date": "2026-10-13",
-"label": "EU AI Act",
-"mentions": 4
-},
-{
-"date": "2026-10-13",
-"label": "Digital Sovereignty",
-"mentions": 3
-},
-{
-"date": "2026-10-13",
-"label": "Agency Information Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-13",
-"label": "Information Collection Activities",
-"mentions": 2
-},
-{
-"date": "2026-10-13",
-"label": "Chrysanthemum White",
-"mentions": 2
-},
-{
-"date": "2026-10-13",
-"label": "AI Governance",
-"mentions": 2
-},
-{
-"date": "2026-10-13",
-"label": "Chip Industry",
-"mentions": 2
-},
-{
-"date": "2026-10-13",
-"label": "Advanced Packaging",
-"mentions": 2
-},
-{
-"date": "2026-10-13",
-"label": "Global AI",
-"mentions": 2
-},
-{
-"date": "2026-10-13",
-"label": "Brad Smith",
-"mentions": 2
-},
-{
 "date": "2026-10-14",
 "label": "AI Regulation",
 "mentions": 7
@@ -4657,6 +4602,86 @@
 {
 "date": "2026-12-12",
 "label": "AI Weekly",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "AI Regulation",
+"mentions": 6
+},
+{
+"date": "2026-12-13",
+"label": "EU AI Act",
+"mentions": 3
+},
+{
+"date": "2026-12-13",
+"label": "United States",
+"mentions": 3
+},
+{
+"date": "2026-12-13",
+"label": "Exchange Inc Notice",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "Proposed Rule Change",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "Agency Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "Information Collection Activities",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "Human Rights",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "Self-Regulatory Organizations",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "Digital Sovereignty",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "Data Centers",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "Tech Policy",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "Big Tech",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "AI Rules",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "Al Jazeera",
+"mentions": 2
+},
+{
+"date": "2026-12-13",
+"label": "Bill Gates",
 "mentions": 2
 }
 ]
