@@ -1,115 +1,5 @@
 [
 {
-"date": "2026-10-14",
-"label": "AI Regulation",
-"mentions": 7
-},
-{
-"date": "2026-10-14",
-"label": "EU AI Act",
-"mentions": 6
-},
-{
-"date": "2026-10-14",
-"label": "Brad Smith",
-"mentions": 3
-},
-{
-"date": "2026-10-14",
-"label": "Agency Information Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-14",
-"label": "Information Collection Activities",
-"mentions": 2
-},
-{
-"date": "2026-10-14",
-"label": "Components Thereof",
-"mentions": 2
-},
-{
-"date": "2026-10-14",
-"label": "Chrysanthemum White",
-"mentions": 2
-},
-{
-"date": "2026-10-14",
-"label": "AI Governance",
-"mentions": 2
-},
-{
-"date": "2026-10-14",
-"label": "Digital Sovereignty",
-"mentions": 2
-},
-{
-"date": "2026-10-14",
-"label": "Global AI",
-"mentions": 2
-},
-{
-"date": "2026-10-15",
-"label": "EU AI Act",
-"mentions": 8
-},
-{
-"date": "2026-10-15",
-"label": "AI Regulation",
-"mentions": 6
-},
-{
-"date": "2026-10-15",
-"label": "Digital Sovereignty",
-"mentions": 4
-},
-{
-"date": "2026-10-15",
-"label": "Brad Smith",
-"mentions": 3
-},
-{
-"date": "2026-10-15",
-"label": "Foreign-Trade Zone FTZ",
-"mentions": 2
-},
-{
-"date": "2026-10-15",
-"label": "Agency Information Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-15",
-"label": "Information Collection Activities",
-"mentions": 2
-},
-{
-"date": "2026-10-15",
-"label": "Morocco World News",
-"mentions": 2
-},
-{
-"date": "2026-10-15",
-"label": "Production Activity",
-"mentions": 2
-},
-{
-"date": "2026-10-15",
-"label": "Components Thereof",
-"mentions": 2
-},
-{
-"date": "2026-10-15",
-"label": "AI Governance",
-"mentions": 2
-},
-{
-"date": "2026-10-15",
-"label": "Co-Packaged Optics",
-"mentions": 2
-},
-{
 "date": "2026-10-16",
 "label": "AI Regulation",
 "mentions": 7
@@ -4682,6 +4572,56 @@
 {
 "date": "2026-12-13",
 "label": "Bill Gates",
+"mentions": 2
+},
+{
+"date": "2026-12-15",
+"label": "EU AI Act",
+"mentions": 3
+},
+{
+"date": "2026-12-15",
+"label": "Global AI Regulation",
+"mentions": 3
+},
+{
+"date": "2026-12-15",
+"label": "AI Regulation Push",
+"mentions": 2
+},
+{
+"date": "2026-12-15",
+"label": "Human Rights",
+"mentions": 2
+},
+{
+"date": "2026-12-15",
+"label": "United States",
+"mentions": 2
+},
+{
+"date": "2026-12-15",
+"label": "Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-12-15",
+"label": "Tech Policy",
+"mentions": 2
+},
+{
+"date": "2026-12-15",
+"label": "Bill Gates",
+"mentions": 2
+},
+{
+"date": "2026-12-15",
+"label": "Al Jazeera",
+"mentions": 2
+},
+{
+"date": "2026-12-15",
+"label": "AI Rules",
 "mentions": 2
 }
 ]
