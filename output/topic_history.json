@@ -1,50 +1,5 @@
 [
 {
-"date": "2026-10-16",
-"label": "AI Regulation",
-"mentions": 7
-},
-{
-"date": "2026-10-16",
-"label": "EU AI Act",
-"mentions": 6
-},
-{
-"date": "2026-10-16",
-"label": "Digital Sovereignty",
-"mentions": 3
-},
-{
-"date": "2026-10-16",
-"label": "Brad Smith",
-"mentions": 3
-},
-{
-"date": "2026-10-16",
-"label": "Agency Information Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-16",
-"label": "Information Collection Activities",
-"mentions": 2
-},
-{
-"date": "2026-10-16",
-"label": "Morocco World News",
-"mentions": 2
-},
-{
-"date": "2026-10-16",
-"label": "Components Thereof",
-"mentions": 2
-},
-{
-"date": "2026-10-16",
-"label": "AI Governance",
-"mentions": 2
-},
-{
 "date": "2026-10-17",
 "label": "EU AI Act",
 "mentions": 7
@@ -4622,6 +4577,36 @@
 {
 "date": "2026-12-15",
 "label": "AI Rules",
+"mentions": 2
+},
+{
+"date": "2026-12-16",
+"label": "Agency Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-12-16",
+"label": "Information Collection Activities",
+"mentions": 2
+},
+{
+"date": "2026-12-16",
+"label": "Collection Activities Submission",
+"mentions": 2
+},
+{
+"date": "2026-12-16",
+"label": "Sakharov Prize",
+"mentions": 2
+},
+{
+"date": "2026-12-16",
+"label": "United States",
+"mentions": 2
+},
+{
+"date": "2026-12-16",
+"label": "Custom AI",
 "mentions": 2
 }
 ]
