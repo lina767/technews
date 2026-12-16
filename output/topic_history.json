@@ -4581,6 +4581,26 @@
 },
 {
 "date": "2026-12-16",
+"label": "EU AI Act",
+"mentions": 5
+},
+{
+"date": "2026-12-16",
+"label": "Global AI Regulation",
+"mentions": 4
+},
+{
+"date": "2026-12-16",
+"label": "Donald Trump",
+"mentions": 3
+},
+{
+"date": "2026-12-16",
+"label": "Digital Services Act",
+"mentions": 2
+},
+{
+"date": "2026-12-16",
 "label": "Agency Information Collection",
 "mentions": 2
 },
@@ -4596,6 +4616,11 @@
 },
 {
 "date": "2026-12-16",
+"label": "Federal AI Regulation",
+"mentions": 2
+},
+{
+"date": "2026-12-16",
 "label": "Sakharov Prize",
 "mentions": 2
 },
@@ -4606,7 +4631,27 @@
 },
 {
 "date": "2026-12-16",
-"label": "Custom AI",
+"label": "National Security",
+"mentions": 2
+},
+{
+"date": "2026-12-16",
+"label": "Xi Jinping",
+"mentions": 2
+},
+{
+"date": "2026-12-16",
+"label": "Big Tech",
+"mentions": 2
+},
+{
+"date": "2026-12-16",
+"label": "Fox Business",
+"mentions": 2
+},
+{
+"date": "2026-12-16",
+"label": "G20 Leaders",
 "mentions": 2
 }
 ]
