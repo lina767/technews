@@ -1,45 +1,5 @@
 [
 {
-"date": "2026-10-17",
-"label": "EU AI Act",
-"mentions": 7
-},
-{
-"date": "2026-10-17",
-"label": "AI Regulation",
-"mentions": 6
-},
-{
-"date": "2026-10-17",
-"label": "Digital Sovereignty",
-"mentions": 4
-},
-{
-"date": "2026-10-17",
-"label": "Agency Information Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-17",
-"label": "Information Collection Activities",
-"mentions": 2
-},
-{
-"date": "2026-10-17",
-"label": "AI Act Deadlines",
-"mentions": 2
-},
-{
-"date": "2026-10-17",
-"label": "Morocco World News",
-"mentions": 2
-},
-{
-"date": "2026-10-17",
-"label": "Components Thereof",
-"mentions": 2
-},
-{
 "date": "2026-10-18",
 "label": "EU AI Act",
 "mentions": 6
@@ -4652,6 +4612,41 @@
 {
 "date": "2026-12-16",
 "label": "G20 Leaders",
+"mentions": 2
+},
+{
+"date": "2026-12-17",
+"label": "Agency Information Collection",
+"mentions": 3
+},
+{
+"date": "2026-12-17",
+"label": "Information Collection Activities",
+"mentions": 3
+},
+{
+"date": "2026-12-17",
+"label": "Digital Services Act",
+"mentions": 2
+},
+{
+"date": "2026-12-17",
+"label": "Collection Activities Submission",
+"mentions": 2
+},
+{
+"date": "2026-12-17",
+"label": "United States",
+"mentions": 2
+},
+{
+"date": "2026-12-17",
+"label": "National Security",
+"mentions": 2
+},
+{
+"date": "2026-12-17",
+"label": "High-NA EUV",
 "mentions": 2
 }
 ]
