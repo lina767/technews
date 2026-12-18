@@ -1,50 +1,5 @@
 [
 {
-"date": "2026-10-18",
-"label": "EU AI Act",
-"mentions": 6
-},
-{
-"date": "2026-10-18",
-"label": "AI Regulation",
-"mentions": 6
-},
-{
-"date": "2026-10-18",
-"label": "Brad Smith",
-"mentions": 3
-},
-{
-"date": "2026-10-18",
-"label": "Agency Information Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-18",
-"label": "Information Collection Activities",
-"mentions": 2
-},
-{
-"date": "2026-10-18",
-"label": "Components Thereof",
-"mentions": 2
-},
-{
-"date": "2026-10-18",
-"label": "AI Governance",
-"mentions": 2
-},
-{
-"date": "2026-10-18",
-"label": "Tamil Nadu",
-"mentions": 2
-},
-{
-"date": "2026-10-18",
-"label": "Digital Sovereignty",
-"mentions": 2
-},
-{
 "date": "2026-10-19",
 "label": "EU AI Act",
 "mentions": 5
@@ -4647,6 +4602,131 @@
 {
 "date": "2026-12-17",
 "label": "High-NA EUV",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "EU AI Act",
+"mentions": 8
+},
+{
+"date": "2026-12-18",
+"label": "Agency Information Collection",
+"mentions": 3
+},
+{
+"date": "2026-12-18",
+"label": "Information Collection Activities",
+"mentions": 3
+},
+{
+"date": "2026-12-18",
+"label": "Global AI Regulation",
+"mentions": 3
+},
+{
+"date": "2026-12-18",
+"label": "Donald Trump",
+"mentions": 3
+},
+{
+"date": "2026-12-18",
+"label": "Xi Jinping",
+"mentions": 3
+},
+{
+"date": "2026-12-18",
+"label": "Digital Services Act",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Proposed Rule Change",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Antidumping Duty Administrative",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Duty Administrative Review",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Collection Activities Submission",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Self-Regulatory Organizations",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "LLC Notice",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Immediate Effectiveness",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "National Security",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "High-NA EUV",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Big Tech",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Washington Post",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Seeking Alpha",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Fox Business",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Modern Ghana",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "BigGo Finance",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Plataforma Media",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Sam Altman",
+"mentions": 2
+},
+{
+"date": "2026-12-18",
+"label": "Financial Crime",
 "mentions": 2
 }
 ]
