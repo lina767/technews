@@ -1,55 +1,5 @@
 [
 {
-"date": "2026-10-19",
-"label": "EU AI Act",
-"mentions": 5
-},
-{
-"date": "2026-10-19",
-"label": "AI Regulation",
-"mentions": 5
-},
-{
-"date": "2026-10-19",
-"label": "Digital Sovereignty",
-"mentions": 4
-},
-{
-"date": "2026-10-19",
-"label": "Agency Information Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-19",
-"label": "Information Collection Activities",
-"mentions": 2
-},
-{
-"date": "2026-10-19",
-"label": "AI Act Deadlines",
-"mentions": 2
-},
-{
-"date": "2026-10-19",
-"label": "Components Thereof",
-"mentions": 2
-},
-{
-"date": "2026-10-19",
-"label": "Tamil Nadu",
-"mentions": 2
-},
-{
-"date": "2026-10-19",
-"label": "Big Tech",
-"mentions": 2
-},
-{
-"date": "2026-10-19",
-"label": "Brad Smith",
-"mentions": 2
-},
-{
 "date": "2026-10-20",
 "label": "EU AI Act",
 "mentions": 6
@@ -4727,6 +4677,101 @@
 {
 "date": "2026-12-18",
 "label": "Financial Crime",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "AI Regulation",
+"mentions": 7
+},
+{
+"date": "2026-12-19",
+"label": "EU AI Act",
+"mentions": 4
+},
+{
+"date": "2026-12-19",
+"label": "Agency Information Collection",
+"mentions": 3
+},
+{
+"date": "2026-12-19",
+"label": "Information Collection Activities",
+"mentions": 3
+},
+{
+"date": "2026-12-19",
+"label": "Big Tech",
+"mentions": 3
+},
+{
+"date": "2026-12-19",
+"label": "Seeking Alpha",
+"mentions": 3
+},
+{
+"date": "2026-12-19",
+"label": "Digital Services Act",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "Proposed Rule Change",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "Antidumping Duty Administrative",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "Duty Administrative Review",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "Collection Activities Submission",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "Self-Regulatory Organizations",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "LLC Notice",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "Immediate Effectiveness",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "United States",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "Donald Trump",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "Gigafactory Texas",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "Washington Post",
+"mentions": 2
+},
+{
+"date": "2026-12-19",
+"label": "Fox Business",
 "mentions": 2
 }
 ]
