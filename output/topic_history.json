@@ -1,85 +1,5 @@
 [
 {
-"date": "2026-10-23",
-"label": "EU AI Act",
-"mentions": 8
-},
-{
-"date": "2026-10-23",
-"label": "AI Regulation",
-"mentions": 7
-},
-{
-"date": "2026-10-23",
-"label": "Agency Information Collection",
-"mentions": 3
-},
-{
-"date": "2026-10-23",
-"label": "Information Collection Activities",
-"mentions": 3
-},
-{
-"date": "2026-10-23",
-"label": "Digital Sovereignty",
-"mentions": 3
-},
-{
-"date": "2026-10-23",
-"label": "Collection Activities Proposed",
-"mentions": 2
-},
-{
-"date": "2026-10-23",
-"label": "Activities Proposed Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-23",
-"label": "Proposed Collection Comment",
-"mentions": 2
-},
-{
-"date": "2026-10-23",
-"label": "Collection Comment Request",
-"mentions": 2
-},
-{
-"date": "2026-10-23",
-"label": "Hogan Lovells Cadwalader",
-"mentions": 2
-},
-{
-"date": "2026-10-23",
-"label": "Data Centers",
-"mentions": 2
-},
-{
-"date": "2026-10-23",
-"label": "Next Generation",
-"mentions": 2
-},
-{
-"date": "2026-10-23",
-"label": "Physical AI",
-"mentions": 2
-},
-{
-"date": "2026-10-23",
-"label": "Edge AI",
-"mentions": 2
-},
-{
-"date": "2026-10-23",
-"label": "Machine Gods",
-"mentions": 2
-},
-{
-"date": "2026-10-23",
-"label": "Big Tech",
-"mentions": 2
-},
-{
 "date": "2026-10-24",
 "label": "Agency Information Collection",
 "mentions": 3
@@ -4922,6 +4842,86 @@
 {
 "date": "2026-12-22",
 "label": "BigGo Finance",
+"mentions": 2
+},
+{
+"date": "2026-12-23",
+"label": "Digital Sovereignty",
+"mentions": 5
+},
+{
+"date": "2026-12-23",
+"label": "BigGo Finance",
+"mentions": 4
+},
+{
+"date": "2026-12-23",
+"label": "EU AI Act",
+"mentions": 3
+},
+{
+"date": "2026-12-23",
+"label": "Semiconductor Policy",
+"mentions": 3
+},
+{
+"date": "2026-12-23",
+"label": "Antidumping Duty Administrative",
+"mentions": 2
+},
+{
+"date": "2026-12-23",
+"label": "Duty Administrative Review",
+"mentions": 2
+},
+{
+"date": "2026-12-23",
+"label": "Monotonic Machine Learning",
+"mentions": 2
+},
+{
+"date": "2026-12-23",
+"label": "AI Data Centers",
+"mentions": 2
+},
+{
+"date": "2026-12-23",
+"label": "National AI Regulation",
+"mentions": 2
+},
+{
+"date": "2026-12-23",
+"label": "US AI Regulation",
+"mentions": 2
+},
+{
+"date": "2026-12-23",
+"label": "South Korea",
+"mentions": 2
+},
+{
+"date": "2026-12-23",
+"label": "Information Collection",
+"mentions": 2
+},
+{
+"date": "2026-12-23",
+"label": "Congress Should",
+"mentions": 2
+},
+{
+"date": "2026-12-23",
+"label": "Supply Chain",
+"mentions": 2
+},
+{
+"date": "2026-12-23",
+"label": "Gigafactory Texas",
+"mentions": 2
+},
+{
+"date": "2026-12-23",
+"label": "Chalamet Calls",
 "mentions": 2
 }
 ]
