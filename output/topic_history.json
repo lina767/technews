@@ -1,90 +1,5 @@
 [
 {
-"date": "2026-10-25",
-"label": "EU AI Act",
-"mentions": 9
-},
-{
-"date": "2026-10-25",
-"label": "AI Regulation",
-"mentions": 7
-},
-{
-"date": "2026-10-25",
-"label": "Agency Information Collection",
-"mentions": 3
-},
-{
-"date": "2026-10-25",
-"label": "Information Collection Activities",
-"mentions": 3
-},
-{
-"date": "2026-10-25",
-"label": "Collection Activities Proposed",
-"mentions": 2
-},
-{
-"date": "2026-10-25",
-"label": "Activities Proposed Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-25",
-"label": "Proposed Collection Comment",
-"mentions": 2
-},
-{
-"date": "2026-10-25",
-"label": "Collection Comment Request",
-"mentions": 2
-},
-{
-"date": "2026-10-25",
-"label": "Hogan Lovells Cadwalader",
-"mentions": 2
-},
-{
-"date": "2026-10-25",
-"label": "Project Gigabit",
-"mentions": 2
-},
-{
-"date": "2026-10-25",
-"label": "Big Tech",
-"mentions": 2
-},
-{
-"date": "2026-10-25",
-"label": "Data Centers",
-"mentions": 2
-},
-{
-"date": "2026-10-25",
-"label": "Next Generation",
-"mentions": 2
-},
-{
-"date": "2026-10-25",
-"label": "Physical AI",
-"mentions": 2
-},
-{
-"date": "2026-10-25",
-"label": "Edge AI",
-"mentions": 2
-},
-{
-"date": "2026-10-25",
-"label": "Digital Sovereignty",
-"mentions": 2
-},
-{
-"date": "2026-10-25",
-"label": "Machine Gods",
-"mentions": 2
-},
-{
 "date": "2026-10-26",
 "label": "AI Regulation",
 "mentions": 8
@@ -4996,6 +4911,96 @@
 },
 {
 "date": "2026-12-24",
+"label": "Chalamet Calls",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "AI Regulation",
+"mentions": 13
+},
+{
+"date": "2026-12-25",
+"label": "Sam Altman",
+"mentions": 5
+},
+{
+"date": "2026-12-25",
+"label": "Semiconductor Policy",
+"mentions": 3
+},
+{
+"date": "2026-12-25",
+"label": "BigGo Finance",
+"mentions": 3
+},
+{
+"date": "2026-12-25",
+"label": "Toxic Substances Control",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "Substances Control Act",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "Control Act TSCA",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "Marine Mammals Incidental",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "Specified Activities Taking",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "Activities Taking Marine",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "Taking Marine Mammals",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "Continental United States",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "Monotonic Machine Learning",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "Gigafactory Texas",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "OpenAI CEO",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "Digital Sovereignty",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
+"label": "York Post",
+"mentions": 2
+},
+{
+"date": "2026-12-25",
 "label": "Chalamet Calls",
 "mentions": 2
 }
