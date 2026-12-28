@@ -1,90 +1,5 @@
 [
 {
-"date": "2026-10-28",
-"label": "AI Regulation",
-"mentions": 12
-},
-{
-"date": "2026-10-28",
-"label": "Digital Sovereignty",
-"mentions": 8
-},
-{
-"date": "2026-10-28",
-"label": "EU AI Act",
-"mentions": 5
-},
-{
-"date": "2026-10-28",
-"label": "Agency Information Collection",
-"mentions": 4
-},
-{
-"date": "2026-10-28",
-"label": "Information Collection Activities",
-"mentions": 4
-},
-{
-"date": "2026-10-28",
-"label": "Collection Activities Proposed",
-"mentions": 2
-},
-{
-"date": "2026-10-28",
-"label": "Activities Proposed Collection",
-"mentions": 2
-},
-{
-"date": "2026-10-28",
-"label": "Proposed Collection Comment",
-"mentions": 2
-},
-{
-"date": "2026-10-28",
-"label": "Collection Comment Request",
-"mentions": 2
-},
-{
-"date": "2026-10-28",
-"label": "Antidumping Duty",
-"mentions": 2
-},
-{
-"date": "2026-10-28",
-"label": "Countervailing Duty",
-"mentions": 2
-},
-{
-"date": "2026-10-28",
-"label": "Project Gigabit",
-"mentions": 2
-},
-{
-"date": "2026-10-28",
-"label": "Big Tech",
-"mentions": 2
-},
-{
-"date": "2026-10-28",
-"label": "AI Era",
-"mentions": 2
-},
-{
-"date": "2026-10-28",
-"label": "Could Help",
-"mentions": 2
-},
-{
-"date": "2026-10-28",
-"label": "Ashwini Vaishnaw",
-"mentions": 2
-},
-{
-"date": "2026-10-28",
-"label": "Data Security",
-"mentions": 2
-},
-{
 "date": "2026-10-29",
 "label": "AI Regulation",
 "mentions": 8
@@ -5027,6 +4942,86 @@
 {
 "date": "2026-12-27",
 "label": "Chalamet Calls",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "AI Regulation",
+"mentions": 8
+},
+{
+"date": "2026-12-28",
+"label": "Sam Altman",
+"mentions": 7
+},
+{
+"date": "2026-12-28",
+"label": "Toxic Substances Control",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "Substances Control Act",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "Control Act TSCA",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "Marine Mammals Incidental",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "Specified Activities Taking",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "Activities Taking Marine",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "Taking Marine Mammals",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "Monotonic Machine Learning",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "EU AI Act",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "Tech Policy",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "Looking Ahead",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "Semiconductor Policy",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "Bernie Sanders",
+"mentions": 2
+},
+{
+"date": "2026-12-28",
+"label": "OpenAI CEO",
 "mentions": 2
 }
 ]
