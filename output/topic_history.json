@@ -1,75 +1,5 @@
 [
 {
-"date": "2026-10-29",
-"label": "AI Regulation",
-"mentions": 8
-},
-{
-"date": "2026-10-29",
-"label": "Digital Sovereignty",
-"mentions": 7
-},
-{
-"date": "2026-10-29",
-"label": "EU AI Act",
-"mentions": 5
-},
-{
-"date": "2026-10-29",
-"label": "Agency Information Collection",
-"mentions": 3
-},
-{
-"date": "2026-10-29",
-"label": "Information Collection Activities",
-"mentions": 3
-},
-{
-"date": "2026-10-29",
-"label": "Comment Request",
-"mentions": 2
-},
-{
-"date": "2026-10-29",
-"label": "Antidumping Duty",
-"mentions": 2
-},
-{
-"date": "2026-10-29",
-"label": "Countervailing Duty",
-"mentions": 2
-},
-{
-"date": "2026-10-29",
-"label": "Project Gigabit",
-"mentions": 2
-},
-{
-"date": "2026-10-29",
-"label": "Semiconductor Manufacturing",
-"mentions": 2
-},
-{
-"date": "2026-10-29",
-"label": "SK Hynix",
-"mentions": 2
-},
-{
-"date": "2026-10-29",
-"label": "Could Help",
-"mentions": 2
-},
-{
-"date": "2026-10-29",
-"label": "TechAfrica News",
-"mentions": 2
-},
-{
-"date": "2026-10-29",
-"label": "Data Security",
-"mentions": 2
-},
-{
 "date": "2026-10-30",
 "label": "EU AI Act",
 "mentions": 5
@@ -5021,6 +4951,66 @@
 },
 {
 "date": "2026-12-28",
+"label": "OpenAI CEO",
+"mentions": 2
+},
+{
+"date": "2026-12-29",
+"label": "AI Regulation",
+"mentions": 8
+},
+{
+"date": "2026-12-29",
+"label": "Sam Altman",
+"mentions": 4
+},
+{
+"date": "2026-12-29",
+"label": "Toxic Substances Control",
+"mentions": 2
+},
+{
+"date": "2026-12-29",
+"label": "Substances Control Act",
+"mentions": 2
+},
+{
+"date": "2026-12-29",
+"label": "Control Act TSCA",
+"mentions": 2
+},
+{
+"date": "2026-12-29",
+"label": "Efficient LLM Decoding",
+"mentions": 2
+},
+{
+"date": "2026-12-29",
+"label": "Tech Policy",
+"mentions": 2
+},
+{
+"date": "2026-12-29",
+"label": "Looking Ahead",
+"mentions": 2
+},
+{
+"date": "2026-12-29",
+"label": "Financial Services",
+"mentions": 2
+},
+{
+"date": "2026-12-29",
+"label": "FOX One",
+"mentions": 2
+},
+{
+"date": "2026-12-29",
+"label": "Bernie Sanders",
+"mentions": 2
+},
+{
+"date": "2026-12-29",
 "label": "OpenAI CEO",
 "mentions": 2
 }
