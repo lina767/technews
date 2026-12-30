@@ -1,60 +1,5 @@
 [
 {
-"date": "2026-10-30",
-"label": "EU AI Act",
-"mentions": 5
-},
-{
-"date": "2026-10-30",
-"label": "AI Regulation",
-"mentions": 5
-},
-{
-"date": "2026-10-30",
-"label": "Digital Sovereignty",
-"mentions": 4
-},
-{
-"date": "2026-10-30",
-"label": "Antidumping Duty",
-"mentions": 2
-},
-{
-"date": "2026-10-30",
-"label": "Countervailing Duty",
-"mentions": 2
-},
-{
-"date": "2026-10-30",
-"label": "UNITED STATES",
-"mentions": 2
-},
-{
-"date": "2026-10-30",
-"label": "Cyber Resilience",
-"mentions": 2
-},
-{
-"date": "2026-10-30",
-"label": "Project Gigabit",
-"mentions": 2
-},
-{
-"date": "2026-10-30",
-"label": "AI Memory",
-"mentions": 2
-},
-{
-"date": "2026-10-30",
-"label": "SK Hynix",
-"mentions": 2
-},
-{
-"date": "2026-10-30",
-"label": "TechAfrica News",
-"mentions": 2
-},
-{
 "date": "2026-10-31",
 "label": "EU AI Act",
 "mentions": 6
@@ -5012,6 +4957,66 @@
 {
 "date": "2026-12-29",
 "label": "OpenAI CEO",
+"mentions": 2
+},
+{
+"date": "2026-12-30",
+"label": "AI Regulation",
+"mentions": 6
+},
+{
+"date": "2026-12-30",
+"label": "EU AI Act",
+"mentions": 3
+},
+{
+"date": "2026-12-30",
+"label": "Efficient LLM Decoding",
+"mentions": 2
+},
+{
+"date": "2026-12-30",
+"label": "Elon Musk Sam",
+"mentions": 2
+},
+{
+"date": "2026-12-30",
+"label": "Musk Sam Altman",
+"mentions": 2
+},
+{
+"date": "2026-12-30",
+"label": "Tech Policy",
+"mentions": 2
+},
+{
+"date": "2026-12-30",
+"label": "Enterprise AI",
+"mentions": 2
+},
+{
+"date": "2026-12-30",
+"label": "FOX One",
+"mentions": 2
+},
+{
+"date": "2026-12-30",
+"label": "Bernie Sanders",
+"mentions": 2
+},
+{
+"date": "2026-12-30",
+"label": "OpenAI CEO",
+"mentions": 2
+},
+{
+"date": "2026-12-30",
+"label": "Musk Altman",
+"mentions": 2
+},
+{
+"date": "2026-12-30",
+"label": "US Congress",
 "mentions": 2
 }
 ]
