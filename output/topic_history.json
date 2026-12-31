@@ -1,60 +1,5 @@
 [
 {
-"date": "2026-10-31",
-"label": "EU AI Act",
-"mentions": 6
-},
-{
-"date": "2026-10-31",
-"label": "AI Regulation",
-"mentions": 5
-},
-{
-"date": "2026-10-31",
-"label": "Digital Sovereignty",
-"mentions": 4
-},
-{
-"date": "2026-10-31",
-"label": "Antidumping Duty",
-"mentions": 2
-},
-{
-"date": "2026-10-31",
-"label": "Countervailing Duty",
-"mentions": 2
-},
-{
-"date": "2026-10-31",
-"label": "Cyber Resilience",
-"mentions": 2
-},
-{
-"date": "2026-10-31",
-"label": "Data Center",
-"mentions": 2
-},
-{
-"date": "2026-10-31",
-"label": "AI Data",
-"mentions": 2
-},
-{
-"date": "2026-10-31",
-"label": "Agentic AI",
-"mentions": 2
-},
-{
-"date": "2026-10-31",
-"label": "TechAfrica News",
-"mentions": 2
-},
-{
-"date": "2026-10-31",
-"label": "NITDA CBN",
-"mentions": 2
-},
-{
 "date": "2026-11-01",
 "label": "EU AI Act",
 "mentions": 7
@@ -5017,6 +4962,46 @@
 {
 "date": "2026-12-30",
 "label": "US Congress",
+"mentions": 2
+},
+{
+"date": "2026-12-31",
+"label": "Agency Information Collection",
+"mentions": 4
+},
+{
+"date": "2026-12-31",
+"label": "Information Collection Activities",
+"mentions": 4
+},
+{
+"date": "2026-12-31",
+"label": "United States",
+"mentions": 3
+},
+{
+"date": "2026-12-31",
+"label": "Collection Activities Proposed",
+"mentions": 2
+},
+{
+"date": "2026-12-31",
+"label": "Previously Approved Collection",
+"mentions": 2
+},
+{
+"date": "2026-12-31",
+"label": "Efficient LLM Decoding",
+"mentions": 2
+},
+{
+"date": "2026-12-31",
+"label": "Requested Extension",
+"mentions": 2
+},
+{
+"date": "2026-12-31",
+"label": "Comment Request",
 "mentions": 2
 }
 ]
