@@ -1,60 +1,5 @@
 [
 {
-"date": "2026-11-01",
-"label": "EU AI Act",
-"mentions": 7
-},
-{
-"date": "2026-11-01",
-"label": "Digital Sovereignty",
-"mentions": 3
-},
-{
-"date": "2026-11-01",
-"label": "Antidumping Duty",
-"mentions": 2
-},
-{
-"date": "2026-11-01",
-"label": "Countervailing Duty",
-"mentions": 2
-},
-{
-"date": "2026-11-01",
-"label": "Cyber Resilience",
-"mentions": 2
-},
-{
-"date": "2026-11-01",
-"label": "Data Center",
-"mentions": 2
-},
-{
-"date": "2026-11-01",
-"label": "Agentic AI",
-"mentions": 2
-},
-{
-"date": "2026-11-01",
-"label": "AI Will",
-"mentions": 2
-},
-{
-"date": "2026-11-01",
-"label": "Semiconductor Manufacturing",
-"mentions": 2
-},
-{
-"date": "2026-11-01",
-"label": "AI Regulation",
-"mentions": 2
-},
-{
-"date": "2026-11-01",
-"label": "TechAfrica News",
-"mentions": 2
-},
-{
 "date": "2026-11-02",
 "label": "EU AI Act",
 "mentions": 7
@@ -5002,6 +4947,131 @@
 {
 "date": "2026-12-31",
 "label": "Comment Request",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "AI Regulation",
+"mentions": 10
+},
+{
+"date": "2027-01-01",
+"label": "Agency Information Collection",
+"mentions": 4
+},
+{
+"date": "2027-01-01",
+"label": "Information Collection Activities",
+"mentions": 4
+},
+{
+"date": "2027-01-01",
+"label": "United States",
+"mentions": 4
+},
+{
+"date": "2027-01-01",
+"label": "Digital Sovereignty",
+"mentions": 3
+},
+{
+"date": "2027-01-01",
+"label": "Bernie Sanders",
+"mentions": 3
+},
+{
+"date": "2027-01-01",
+"label": "Collection Activities Proposed",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Previously Approved Collection",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Efficient LLM Decoding",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Elon Musk Sam",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Musk Sam Altman",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Sundar Pichai Elon",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Pichai Elon Musk",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Requested Extension",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Comment Request",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Further Strengthening",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Artificial Intelligence",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Musk Zuckerberg",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Business Journals",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Fox Business",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Musk Altman",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "CNBC TV18",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Enterprise AI",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "Economic Times",
+"mentions": 2
+},
+{
+"date": "2027-01-01",
+"label": "US Congress",
 "mentions": 2
 }
 ]
